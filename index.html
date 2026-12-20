@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HallBite: Your Mess, Your Voice, Your Choice!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+    <div class="navbar-upper">
+        <div class="title"><img src="logo-only.png" alt="logo" id="title-img">Hall<span>Bite</span></div>
+                    <div class="search">
+                <input type="text" name="search" id="search" placeholder="Search any dish across the week (try Samosa)">
+                <div class="search-button"><i id="search-icon" data-lucide="search"></i></div>
+            </div>
+            <input type="checkbox" id="theme-toggle">
+            <label class="switch" for="theme-toggle"></label>
+        <button class="login" onclick="auth()">Login</button>
+    </div>
+    </div>
+    </nav>
+
+    <div class="main-home">
+        <img src="logo.png" alt="logo" class="home-img">
+        <div class="content-home">
+        <h1>Welcome to Hall<span style="color: var(--brand-gold);">Bite!</span></h1>
+        <h2>Your Mess, Your Voice, Your Choice</h2>
+        <p>Welcome to HallBite, your ultimate mess companion at IIT Kharagpur! Explore weekly mess menus, discover what's cooking, 
+            rate your favourite dishes, and stay updated with polls, feedback, and announcements. 
+            Everything you need to make your everyday dining experience smarter, simpler, and more enjoyable — all in one place!</p>
+        </div>
+
+    </div>
+    <div class="home-button" onclick="auth()">Get Started Now!</div>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="scripts.js" defer></script>
+</body>
+</html>

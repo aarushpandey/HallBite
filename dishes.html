@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HallBite: Your Mess, Your Voice, Your Choice!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="navbar-upper">
+            <div class="title"><img src="logo-only.png" alt="logo" id="title-img">Hall<span>Bite</span></div>
+            <div class="search">
+                <input type="text" name="search" id="search" placeholder="Search any dish across the week (try Samosa)">
+                <div class="search-button"><i id="search-icon" data-lucide="search"></i></div>
+            </div>
+            <input type="checkbox" id="theme-toggle">
+            <label class="switch" for="theme-toggle"></label>
+            <button class="login" onclick="logout()">Logout (Admin)</button>
+        </div>
+        <!-- <div class="tabs">
+            <div class="navbar-lower">
+                <div class="tab" id="dashboard-tab" data-target="dashboard-section"><i data-lucide="layout-grid"></i>Dashboard</div>
+                <div class="tab active-tab" id="menu-tab" data-target="menu-section"><i data-lucide="square-menu"></i>Menu</div>
+                <div class="tab" id="polls-tab" data-target="polls-section"><i data-lucide="user-round-group"></i>Polls</div>
+                <div class="tab" id="complaints-tab" data-target="complaints-section"><i data-lucide="message-square-plus"></i>Feedbacks and Complaints</div>
+            </div>
+        </div> -->
+    </nav>
+
+    <div class="main">
+        <section class="view-dishes">
+            <div class="menu-button-container">
+                <button class="menu-button" id="view-dishes" onclick="window.location.href = 'admin.html'"><i data-lucide="arrow-left"></i>Back to Dashboard</button>
+                <button class="menu-button" id="add-dishes" onclick="alert('Yet to be Implemented')"><i data-lucide="plus"></i>Add Dishes</button>
+            </div>
+            <div class="cards" id="dish-cards">
+
+            </div>
+        </section>
+        <section class="add-dishes">
+
+        </section>
+    </div>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="scripts.js" defer></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "C001",
+    "category": "Food Quality",
+    "meal": "Dinner",
+    "date": "2026-12-16",
+    "description": "The rice served during dinner was undercooked.",
+    "status": "Pending",
+    "adminRemark": ""
+  },
+  {
+    "id": "C002",
+    "category": "Hygiene",
+    "meal": "Lunch",
+    "date": "2026-12-16",
+    "description": "The dining tables were not properly cleaned before lunch.",
+    "status": "Pending",
+    "adminRemark": "Cleaning staff have been notified."
+  },
+  {
+    "id": "C003",
+    "category": "Food Quantity",
+    "meal": "Breakfast",
+    "date": "2026-12-15",
+    "description": "The quantity of poha served was insufficient.",
+    "status": "Resolved",
+    "adminRemark": "Additional servings have been arranged."
+  },
+  {
+    "id": "C004",
+    "category": "Missing Menu Item",
+    "meal": "Lunch",
+    "date": "2026-12-15",
+    "description": "Paneer curry listed on the weekly menu was not served.",
+    "status": "Pending",
+    "adminRemark": ""
+  },
+  {
+    "id": "C005",
+    "category": "Water Availability",
+    "meal": "Dinner",
+    "date": "2026-12-14",
+    "description": "The drinking water dispenser near the dining area was empty.",
+    "status": "Resolved",
+    "adminRemark": "Water dispenser has been refilled."
+  },
+  {
+    "id": "C006",
+    "category": "Staff Behaviour",
+    "meal": "Lunch",
+    "date": "2026-12-14",
+    "description": "A staff member responded rudely when asked for an additional serving.",
+    "status": "Pending",
+    "adminRemark": "The matter has been referred to the mess supervisor."
+  },
+  {
+    "id": "C007",
+    "category": "Food Quality",
+    "meal": "Snacks",
+    "date": "2026-12-13",
+    "description": "The samosas were excessively oily.",
+    "status": "Resolved",
+    "adminRemark": "Feedback communicated to the kitchen."
+  },
+  {
+    "id": "C008",
+    "category": "Hygiene",
+    "meal": "Breakfast",
+    "date": "2026-12-13",
+    "description": "The floor near the serving counter was dirty.",
+    "status": "Pending",
+    "adminRemark": ""
+  },
+  {
+    "id": "C009",
+    "category": "Infrastructure",
+    "meal": "Dinner",
+    "date": "2026-12-12",
+    "description": "One of the ceiling fans in the dining hall is not working.",
+    "status": "Pending",
+    "adminRemark": "Maintenance team has been informed."
+  },
+  {
+    "id": "C010",
+    "category": "Food Quality",
+    "meal": "Lunch",
+    "date": "2026-12-12",
+    "description": "The dal was unusually salty.",
+    "status": "Resolved",
+    "adminRemark": "Kitchen staff have been advised to monitor seasoning."
+  },
+  {
+    "id": "C011",
+    "category": "Food Quantity",
+    "meal": "Dinner",
+    "date": "2026-12-11",
+    "description": "Food ran out before the scheduled dinner closing time.",
+    "status": "Pending",
+    "adminRemark": ""
+  },
+  {
+    "id": "C012",
+    "category": "Missing Menu Item",
+    "meal": "Breakfast",
+    "date": "2026-12-11",
+    "description": "Milk was missing despite being listed in the menu.",
+    "status": "Resolved",
+    "adminRemark": "Milk supply has been restored."
+  },
+  {
+    "id": "C013",
+    "category": "Water Availability",
+    "meal": "Lunch",
+    "date": "2026-12-10",
+    "description": "The water cooler was not functioning.",
+    "status": "Pending",
+    "adminRemark": "Technician visit has been requested."
+  },
+  {
+    "id": "C014",
+    "category": "Food Quality",
+    "meal": "Dinner",
+    "date": "2026-12-10",
+    "description": "The chapatis were cold when served.",
+    "status": "Resolved",
+    "adminRemark": "Serving arrangements have been adjusted."
+  },
+  {
+    "id": "C015",
+    "category": "Staff Behaviour",
+    "meal": "Breakfast",
+    "date": "2026-12-09",
+    "description": "The serving staff refused to provide the listed portion.",
+    "status": "Pending",
+    "adminRemark": ""
+  },
+  {
+    "id": "C016",
+    "category": "Hygiene",
+    "meal": "Lunch",
+    "date": "2026-12-09",
+    "description": "The serving utensils appeared unclean.",
+    "status": "Pending",
+    "adminRemark": "Hygiene inspection has been requested."
+  },
+  {
+    "id": "C017",
+    "category": "Infrastructure",
+    "meal": "Dinner",
+    "date": "2026-12-08",
+    "description": "Several lights near the dining area are not working.",
+    "status": "Resolved",
+    "adminRemark": "Electrical maintenance completed."
+  },
+  {
+    "id": "C018",
+    "category": "Food Quantity",
+    "meal": "Snacks",
+    "date": "2026-12-08",
+    "description": "The evening snacks were insufficient for students arriving later.",
+    "status": "Pending",
+    "adminRemark": ""
+  },
+  {
+    "id": "C019",
+    "category": "Missing Menu Item",
+    "meal": "Dinner",
+    "date": "2026-12-07",
+    "description": "Ice cream listed as dessert was unavailable.",
+    "status": "Resolved",
+    "adminRemark": "Availability issue addressed with the supplier."
+  },
+  {
+    "id": "C020",
+    "category": "Food Quality",
+    "meal": "Breakfast",
+    "date": "2026-12-07",
+    "description": "The tea was served lukewarm.",
+    "status": "Resolved",
+    "adminRemark": "Kitchen staff have been informed."
+  },
+  {
+    "id": "C021",
+    "category": "Hygiene",
+    "meal": "Dinner",
+    "date": "2026-12-06",
+    "description": "The waste bins near the dining hall were overflowing.",
+    "status": "Pending",
+    "adminRemark": ""
+  },
+  {
+    "id": "C022",
+    "category": "Infrastructure",
+    "meal": "Lunch",
+    "date": "2026-12-06",
+    "description": "The dining hall entrance door is difficult to open.",
+    "status": "Pending",
+    "adminRemark": "Maintenance inspection scheduled."
+  },
+  {
+    "id": "C023",
+    "category": "Food Quantity",
+    "meal": "Breakfast",
+    "date": "2026-12-05",
+    "description": "There were not enough bread slices available.",
+    "status": "Resolved",
+    "adminRemark": "Stock quantities have been revised."
+  },
+  {
+    "id": "C024",
+    "category": "Food Quality",
+    "meal": "Lunch",
+    "date": "2026-12-05",
+    "description": "The vegetables were overcooked.",
+    "status": "Pending",
+    "adminRemark": ""
+  },
+  {
+    "id": "C025",
+    "category": "Staff Behaviour",
+    "meal": "Dinner",
+    "date": "2026-12-04",
+    "description": "Students experienced delays while requesting additional food.",
+    "status": "Resolved",
+    "adminRemark": "Serving staff allocation has been reviewed."
+  },
+  {
+    "id": "C026",
+    "category": "Water Availability",
+    "meal": "Breakfast",
+    "date": "2026-12-04",
+    "description": "Water supply was interrupted near the dining area.",
+    "status": "Resolved",
+    "adminRemark": "Water supply restored."
+  },
+  {
+    "id": "C027",
+    "category": "Missing Menu Item",
+    "meal": "Snacks",
+    "date": "2026-12-03",
+    "description": "The scheduled evening fruit serving was unavailable.",
+    "status": "Pending",
+    "adminRemark": ""
+  },
+  {
+    "id": "C028",
+    "category": "Hygiene",
+    "meal": "Lunch",
+    "date": "2026-12-03",
+    "description": "The handwashing area was not clean.",
+    "status": "Resolved",
+    "adminRemark": "Cleaning frequency has been increased."
+  },
+  {
+    "id": "C029",
+    "category": "Infrastructure",
+    "meal": "Dinner",
+    "date": "2026-12-02",
+    "description": "A few dining tables are unstable.",
+    "status": "Pending",
+    "adminRemark": ""
+  },
+  {
+    "id": "C030",
+    "category": "Food Quality",
+    "meal": "Snacks",
+    "date": "2026-12-02",
+    "description": "The evening sandwich filling was too dry.",
+    "status": "Resolved",
+    "adminRemark": "Kitchen supervisor is reviewing the feedback."
+  }
+]

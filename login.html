@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HallBite: Your Mess, Your Voice, Your Choice!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+    <div class="navbar-upper">
+        <div class="title"><img src="logo-only.png" alt="logo" id="title-img">Hall<span>Bite</span></div>
+        <div class="search">
+            <input type="text" name="search" id="search" placeholder="Search any dish across the week (try Samosa)">
+            <div class="search-button"><i id="search-icon" data-lucide="search"></i></div>
+        </div>
+            <input type="checkbox" id="theme-toggle">
+            <label class="switch" for="theme-toggle"></label>
+        <button class="login" onclick="window.location.href = 'index.html'" >Back</button>
+
+    </div>
+
+    </nav>
+
+    <div class="main-login">
+    <div class="login-card">
+        <div class="login-title">WELCOME BACK!</div>
+        <div class="login-hint">Student Login: student, student@ </div>
+        <div class="login-hint">Admin Login: admin, admin@ </div>
+        <input type="text" placeholder="Enter login ID" id="login-id">
+        <input type="password" placeholder="Enter password" id="password">
+        <button class="submit-button" onclick="login()">Login</button>
+    </div>
+    </div>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="scripts.js" defer></script>
+<script>
+    lucide.createIcons();
+</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "mon": {
+    "breakfast": ["D001", "D002"],
+    "lunch": ["D012", "D056", "D013"],
+    "snacks": ["D023"],
+    "dinner": ["D030", "D048"]
+  },
+  "tues": {
+    "breakfast": ["D005", "D006"],
+    "lunch": ["D014"],
+    "snacks": ["D024"],
+    "dinner": ["D031", "D047"]
+  },
+  "wednes": {
+    "breakfast": ["D007"],
+    "lunch": ["D015", "D045", "D039"],
+    "snacks": ["D025"],
+    "dinner": ["D032", "D033"]
+  },
+  "thurs": {
+    "breakfast": ["D008"],
+    "lunch": ["D017", "D050"],
+    "snacks": ["D026"],
+    "dinner": ["D034", "D044"]
+  },
+  "fri": {
+    "breakfast": ["D009"],
+    "lunch": ["D018", "D045", "D019"],
+    "snacks": ["D027"],
+    "dinner": ["D035", "D036"]
+  },
+  "satur": {
+    "breakfast": ["D010"],
+    "lunch": ["D020", "D049"],
+    "snacks": ["D028"],
+    "dinner": ["D037"]
+  },
+  "sun": {
+    "breakfast": ["D011"],
+    "lunch": ["D021", "D046", "D022"],
+    "snacks": ["D029"],
+    "dinner": ["D038", "D039"]
+  }
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HallBite: Your Mess, Your Voice, Your Choice!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav>
+        <div class="navbar-upper">
+            <div class="title"><img src="logo-only.png" alt="logo" id="title-img">Hall<span>Bite</span></div>
+            <div class="search">
+                <input type="text" name="search" id="search" placeholder="Search any dish across the week (try Samosa)">
+                <div class="search-button"><i id="search-icon" data-lucide="search"></i></div>
+            </div>
+            <input type="checkbox" id="theme-toggle">
+            <label class="switch" for="theme-toggle"></label>
+            <button class="login" onclick="logout()">Logout (Student)</button>
+
+        </div>
+        <div class="tabs">
+            <div class="navbar-lower">
+                <div class="tab active-tab" data-target="home-section"><i data-lucide="house"></i>Home</div>
+                <div class="tab" data-target="menu-section"><i data-lucide="square-menu"></i>Menu</div>
+                <div class="tab" data-target="food-o-meter-section"><i data-lucide="gauge"></i>Food-O-Meter</div>
+                <div class="tab" data-target="feedback-section"><i data-lucide="user-round-group"></i>Community and
+                    Feedback</div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main">
+        <section class="section home-section active-section" id="home-section">
+            <h1 style="text-align: center; margin-top: 4vw;">Welcome, student! </h1>
+            <div class="menu-day-card">
+
+                <h3 class="menu-day-name" style="text-align: center;">TODAY'S MENU</h3>
+
+                <div class="menu-day">
+
+                    <i class="carousel-arrow" data-lucide="circle-chevron-left" data-direction="left"></i>
+
+                    <!-- Breakfast -->
+                    <div class="menu-meal active-meal" data-meal="breakfast">
+                        <div class="menu-type-name">BREAKFAST</div>
+
+                        <div class="menu-item-veg">
+                            <div class="item-name"></div>
+                        </div>
+
+                        <div class="menu-item-veg">
+                            <div class="item-name"></div>
+                        </div>
+                    </div>
+
+                    <!-- Lunch -->
+                    <div class="menu-meal" data-meal="lunch">
+                        <div class="menu-type-name">LUNCH</div>
+                    </div>
+
+                    <!-- Snacks -->
+                    <div class="menu-meal" data-meal="snacks">
+                        <div class="menu-type-name">SNACKS</div>
+                    </div>
+
+                    <!-- Dinner -->
+                    <div class="menu-meal" data-meal="dinner">
+                        <div class="menu-type-name">DINNER</div>
+                    </div>
+
+                    <i class="carousel-arrow" data-lucide="circle-chevron-right" data-direction="right"></i>
+
+                </div>
+                 <div class="home-button" style="margin: 2vw;justify-self: center;" onclick="alert('We will soon inform the manager (demo)')">Request Sick Food</div>
+            </div>
+        </section>
+        <section class="section menu-section" id="menu-section">
+            <div id="menu-card">
+
+            </div>
+        </section>
+        <section class="section food-o-meter-section" id="food-o-meter-section">FOOD-O-METER
+            <div>Yet to be implemented</div>
+        </section>
+        <section class="section feedback-section" id="feedback-section">FEEDBACK
+            <div>Yet to be implemented</div>
+        </section>
+    </div>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="scripts.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,338 @@
+{
+    "D001": {
+        "name": "Dal Puri",
+        "category": "veg",
+        "quantity": "4 pcs",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D002": {
+        "name": "Ghugni",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D003": {
+        "name": "Chocos/Corn Flakes",
+        "category": "veg",
+        "quantity": "1 packet",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D004": {
+        "name": "Bread with butter/jam",
+        "category": "veg",
+        "quantity": "4 pcs bread",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D005": {
+        "name": "Utthapam",
+        "category": "veg",
+        "quantity": "2 pcs",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D006": {
+        "name": "Besan Chilla",
+        "category": "veg",
+        "quantity": "1 pc",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D007": {
+        "name": "Methi Paratha",
+        "category": "veg",
+        "quantity": "2 pcs",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D008": {
+        "name": "Chhole Bhature",
+        "category": "veg",
+        "quantity": "2 pcs",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D009": {
+        "name": "Idli Sambhar with Chutney",
+        "category": "veg",
+        "quantity": "4 pcs",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D010": {
+        "name": "Masala Dosa",
+        "category": "veg",
+        "quantity": "1 pc",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D011": {
+        "name": "Aloo Paratha with Pickle/Chutney",
+        "category": "veg",
+        "quantity": "2 pcs",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D012": {
+        "name": "Rajma",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D013": {
+        "name": "Sarso Fish Curry",
+        "category": "non_veg",
+        "quantity": "1 pc; 50 g raw",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D014": {
+        "name": "Matar Paneer",
+        "category": "veg",
+        "quantity": "50 g",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D015": {
+        "name": "Aloo Peas Curry",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D016": {
+        "name": "Boiled Egg",
+        "category": "non_veg",
+        "quantity": "2 pcs",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D017": {
+        "name": "Pumpkin Chana",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D018": {
+        "name": "Aloo, Cabbage, Peas",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D019": {
+        "name": "Fish Curry",
+        "category": "non_veg",
+        "quantity": "1pc; 50g raw",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D020": {
+        "name": "Kadhi Pakoda",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D021": {
+        "name": "Biryani and Paneer",
+        "category": "veg",
+        "quantity": "50g paneer butter masala",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D022": {
+        "name": "Chicken Biryani",
+        "category": "non_veg",
+        "quantity": "100g raw chicken; 2 pcs",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D023": {
+        "name": "Vada Pav",
+        "category": "veg",
+        "quantity": "1 pc",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D024": {
+        "name": "Kachori",
+        "category": "veg",
+        "quantity": "2 pcs",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D025": {
+        "name": "Veg Pakoda",
+        "category": "veg",
+        "quantity": "1 plate",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D026": {
+        "name": "Dahi Bada",
+        "category": "veg",
+        "quantity": "1 pc",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D027": {
+        "name": "Papdi Chat",
+        "category": "veg",
+        "quantity": "1 plate",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D028": {
+        "name": "Samosa",
+        "category": "veg",
+        "quantity": "2 pcs",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D029": {
+        "name": "Biscuit/Namkeen",
+        "category": "veg",
+        "quantity": "1 packet",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D030": {
+        "name": "Veg Manchurian",
+        "category": "veg",
+        "quantity": "3 pcs Manchurian",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D031": {
+        "name": "Chana Masala",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D032": {
+        "name": "Paneer Do Pyaza",
+        "category": "veg",
+        "quantity": "50 g",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D033": {
+        "name": "Kadhai Chicken",
+        "category": "non_veg",
+        "quantity": "3 pcs; 100 g raw",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D034": {
+        "name": "Dal Tadka",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D035": {
+        "name": "Kadhai Paneer",
+        "category": "veg",
+        "quantity": "50 g",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D036": {
+        "name": "Chicken Kasa",
+        "category": "non_veg",
+        "quantity": "100g raw",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D037": {
+        "name": "Jeera Rice with Dal Makhani",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D038": {
+        "name": "Mix Veg with Fryums",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D039": {
+        "name": "Egg Curry",
+        "category": "non_veg",
+        "quantity": "2 pcs",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D040": {
+        "name": "Roti",
+        "category": "veg",
+        "quantity": "as required",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D041": {
+        "name": "Rice",
+        "category": "veg",
+        "quantity": "as required",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D042": {
+        "name": "Dal",
+        "category": "veg",
+        "quantity": "as required",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D043": {
+        "name": "Sambar",
+        "category": "veg",
+        "quantity": "as required",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D044": {
+        "name": "Aloo Soyabean",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D045": {
+        "name": "Curd",
+        "category": "veg",
+        "quantity": "100g",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D046": {
+        "name": "Raita",
+        "category": "veg",
+        "quantity": "as required",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D047": {
+        "name": "Fruit Custard",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D048": {
+        "name": "Rice Kheer",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D049": {
+        "name": "Litchi Juice",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D050": {
+        "name": "Buttermilk",
+        "category": "veg",
+        "quantity": "Subject to Availability",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D051": {
+        "name": "Milk",
+        "category": "veg",
+        "quantity": "as required",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D052": {
+        "name": "Tea/Coffee",
+        "category": "veg",
+        "quantity": "as required",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D053": {
+        "name": "Banana",
+        "category": "veg",
+        "quantity": "as required",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D054": {
+        "name": "Pickle",
+        "category": "veg",
+        "quantity": "as required",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D055": {
+        "name": "Salad",
+        "category": "veg",
+        "quantity": "as required",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    },
+    "D056": {
+        "name": "Boondi Raita",
+        "category": "veg",
+        "quantity": "as required",
+        "image": "https://holycowvegan.net/wp-content/uploads/2025/10/chole-bhature.jpg"
+    }
+}
