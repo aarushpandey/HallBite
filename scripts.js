@@ -40,15 +40,13 @@ theme_toggle.addEventListener("change", () => {
 
 // ---------- Auth ----------
 function auth() {
-    if (window.location.pathname.split("/").pop() === "index.html") {
-        let user_type = localStorage.getItem("user_type")
+    let user_type = localStorage.getItem("user_type");
 
-        if (user_type) {
-            window.location.href = `${user_type}.html`
-        }
-        else {
-            window.location.href = `login.html`
-        }
+    if (user_type === "student" || user_type === "admin") {
+        window.location.href = `${user_type}.html`;
+    }
+    else {
+        window.location.href = "login.html";
     }
 }
 
